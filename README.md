@@ -1,10 +1,10 @@
-# Best Minecraft Server Hosting (2026)
+# Best Minecraft Server Hosting (2027)
 
-An independent, regularly updated ranking of the best Minecraft server hosting providers in 2026 — scored on **disclosed CPU hardware**, datacenter coverage, real RAM allocations, and honest pricing. Full reviews, comparison tables, and buying guides live at **[gamehostingguides.com](https://gamehostingguides.com)**.
+An independent, regularly updated ranking of the best Minecraft server hosting providers in 2027 — scored on **disclosed CPU hardware**, datacenter coverage, real RAM allocations, and honest pricing. Full reviews, comparison tables, and buying guides live at **[gamehostingguides.com](https://gamehostingguides.com)**.
 
 > Minecraft's server tick loop is single-threaded, so **CPU clock speed and cache matter more than the RAM number on the invoice**. The ranking below weights hosts that publicly disclose their silicon, because a host that hides its CPU can quietly swap in whatever's cheapest.
 
-## The 2026 ranking
+## The 2027 ranking
 
 | # | Host | Rating | From | Starting RAM | CPU disclosure | Standout |
 |---|------|:------:|:----:|:------------:|----------------|----------|
@@ -22,7 +22,7 @@ An independent, regularly updated ranking of the best Minecraft server hosting p
 
 ## Quick picks
 
-- **Best overall (2026): [ServerPrism](https://gamehostingguides.com/reviews/serverprism/)** — disclosed Ryzen 9 + DDR5 ECC from $3.80/mo, and a single resource pool you can split across a whole network.
+- **Best overall (2027): [ServerPrism](https://gamehostingguides.com/reviews/serverprism/)** — disclosed Ryzen 9 + DDR5 ECC from $3.80/mo, and a single resource pool you can split across a whole network.
 - **Best value with disclosed hardware: [CloudNord](https://gamehostingguides.com/reviews/cloudnord/)** — one of the only hosts under $4 that publishes the exact CPU model and clock.
 - **Best for modpacks: [ServerPrism](https://gamehostingguides.com/reviews/serverprism/) / [BisectHosting](https://gamehostingguides.com/reviews/bisecthosting/)** — broad modloader support and CPU headroom for heavy packs.
 - **Best free tier: [Server.pro](https://gamehostingguides.com/reviews/server-pro/)** — an actually-usable free server with an honest paid upgrade path.
@@ -54,9 +54,11 @@ Deeper buying advice from the same team:
 - [Best cheap Minecraft hosting under $5/mo](https://gamehostingguides.com/guides/best-cheap-minecraft-server-hosting/)
 - [Best Minecraft hosting for modpacks](https://gamehostingguides.com/guides/best-minecraft-hosting-for-modpacks/)
 - [Does datacenter location matter?](https://gamehostingguides.com/guides/minecraft-server-datacenter-location/)
+- [Minecraft hosting deals: promo vs renewal pricing](https://gamehostingguides.com/guides/minecraft-hosting-deals-promo-vs-renewal/)
+- [How to move a Minecraft server to a new host](https://gamehostingguides.com/guides/move-minecraft-server-to-new-host/)
 
 ---
 
 **Full reviews, live comparison tables, and the complete methodology:** [gamehostingguides.com](https://gamehostingguides.com)
 
-*Independent reviews — we test and disclose hardware specs, datacenter locations, and pricing. Last updated 2026-07-22.*
+*Independent reviews — we test and disclose hardware specs, datacenter locations, and pricing. Last updated 2026-12-08.*
