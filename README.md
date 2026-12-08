@@ -12,11 +12,11 @@ An independent, regularly updated ranking of the best Minecraft server hosting p
 | 2 | **[CloudNord](https://gamehostingguides.com/reviews/cloudnord/)** | ⭐ 8.7 / 10 | $3.99/mo | 2 GB | Ryzen 7 7700 (4.9 GHz) or i9-11900K — **exact model published** | Names the silicon at a sub-$4 entry price |
 | 3 | **[Nodecraft](https://gamehostingguides.com/reviews/nodecraft/)** | ⭐ 8.5 / 10 | $5.96/mo | 2 GB | Ryzen 9 & EPYC (SKUs not disclosed) | Swap between 59+ games on one server, configs intact; strong backups |
 | 4 | **[Apex Hosting](https://gamehostingguides.com/reviews/apex-hosting/)** | ⭐ 8.2 / 10 | $4.49/mo | 1 GB | Ryzen 9 7950X on EX tier (not disclosed at checkout) | Huge 18-location footprint with one-click modpacks |
-| 5 | **[BisectHosting](https://gamehostingguides.com/reviews/bisecthosting/)** | ⭐ 8.0 / 10 | $2.99/mo | 2 GB | Premium: higher-clock, low-contention nodes (models not disclosed) | 2,300+ modpack library, 13+ global locations |
+| 5 | **[BisectHosting](https://gamehostingguides.com/reviews/bisecthosting/)** | ⭐ 8.0 / 10 | $5.99/mo | 2 GB | Not disclosed ("Modern Hardware") | 2,300+ modpack library, 21 global locations; single BisectOne plan |
 | 6 | **[Shockbyte](https://gamehostingguides.com/reviews/shockbyte/)** | ⭐ 7.0 / 10 | $2.50/mo | 1 GB | Ryzen 9 7950X / EPYC 4465P / Xeon E-2276G (varies by node) | Cheap entry tier with global node coverage |
 | 7 | **[Hostinger](https://gamehostingguides.com/reviews/hostinger/)** | ⭐ 7.0 / 10 | $11.99/mo | 4 GB | AMD EPYC (7003-series, e.g. EPYC 7543P) | VPS power with game-server simplicity |
-| 8 | **[MCProHosting](https://gamehostingguides.com/reviews/mcprohosting/)** | ⭐ 6.5 / 10 | $7.99/mo | 1 GB | Legacy Xeon → new orders on Apex Ryzen fleet | Historic brand, now operating under Apex |
-| 9 | **[Server.pro](https://gamehostingguides.com/reviews/server-pro/)** | ⭐ 6.0 / 10 | Free / paid | 1 GB | EPYC 7351P (free) → Ryzen 7 5800X → Ryzen 9 9950X3D (tiered) | Genuinely free tier with a real upgrade path |
+| 8 | **[MCProHosting](https://gamehostingguides.com/reviews/mcprohosting/)** | ⭐ 6.5 / 10 | $7.99/mo | 1 GB | Orders now go through Apex Hosting | Historic brand, now operating under Apex |
+| 9 | **[Server.pro](https://gamehostingguides.com/reviews/server-pro/)** | ⭐ 6.0 / 10 | Free / paid | 2 GB | EPYC 7351P (free) → Ryzen 7 5800X → Ryzen 9 9950X3D (tiered) | Genuinely free tier with a real upgrade path |
 
 *Prices are the lowest advertised monthly rate at time of writing and typically buy a shared-CPU plan. Ratings reflect our full-review scoring — see each linked review for the breakdown.*
 
