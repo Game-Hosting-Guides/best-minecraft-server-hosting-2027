@@ -8,8 +8,8 @@ An independent, regularly updated ranking of the best Minecraft server hosting p
 
 | # | Host | Rating | From | Starting RAM | CPU disclosure | Standout |
 |---|------|:------:|:----:|:------------:|----------------|----------|
-| 1 | **[ServerPrism](https://gamehostingguides.com/reviews/serverprism/)** | ⭐ 9.0 / 10 | $6.58/mo | 2 GB | Ryzen 9-series + DDR5 ECC 5600 MHz, PCIe Gen4 NVMe | One plan split across multiple servers, proxies, databases & bots |
-| 2 | **[CloudNord](https://gamehostingguides.com/reviews/cloudnord/)** | ⭐ 8.7 / 10 | $5.19/mo | 4 GB | Ryzen 7 7700 (4.9 GHz) or i9-11900K; **exact model published** | Names the silicon at a $5.19 entry price |
+| 1 | **[ServerPrism](https://gamehostingguides.com/reviews/serverprism/)** | ⭐ 9.0 / 10 | $6.58/mo ($5.59 with HOLIDAY15) | 2 GB | Ryzen 9-series + DDR5 ECC 5600 MHz, PCIe Gen4 NVMe | One plan split across multiple servers, proxies, databases & bots |
+| 2 | **[CloudNord](https://gamehostingguides.com/reviews/cloudnord/)** | ⭐ 8.7 / 10 | $5.19/mo ($3.89 with XMAS25) | 4 GB | Ryzen 7 7700 (4.9 GHz) or i9-11900K; **exact model published** | Names the silicon at a $5.19 entry price |
 | 3 | **[Nodecraft](https://gamehostingguides.com/reviews/nodecraft/)** | ⭐ 8.5 / 10 | $5.96/mo | 2 GB | Ryzen 9 & EPYC (SKUs not disclosed) | Swap between 59+ games on one server, configs intact; strong backups |
 | 4 | **[Apex Hosting](https://gamehostingguides.com/reviews/apex-hosting/)** | ⭐ 8.2 / 10 | $4.49/mo | 1 GB | Ryzen 9 7950X on EX tier (not disclosed at checkout) | Huge 18-location footprint with one-click modpacks |
 | 5 | **[BisectHosting](https://gamehostingguides.com/reviews/bisecthosting/)** | ⭐ 8.0 / 10 | $5.99/mo | 2 GB | Not disclosed ("Modern Hardware") | 2,300+ modpack library, 21 global locations; single BisectOne plan |
@@ -22,8 +22,8 @@ An independent, regularly updated ranking of the best Minecraft server hosting p
 
 ## Quick picks
 
-- **Best overall (2027): [ServerPrism](https://gamehostingguides.com/reviews/serverprism/)**: disclosed Ryzen 9 + DDR5 ECC from $6.58/mo ($4.61 billed yearly), and a single resource pool you can split across a whole network.
-- **Best value with disclosed hardware: [CloudNord](https://gamehostingguides.com/reviews/cloudnord/)**: publishes the exact CPU model and clock on plans from $5.19/mo (4 GB).
+- **Best overall (2027): [ServerPrism](https://gamehostingguides.com/reviews/serverprism/)**: disclosed Ryzen 9 + DDR5 ECC from $6.58/mo ($4.61 billed yearly, or $3.92 with the HOLIDAY15 code), and a single resource pool you can split across a whole network.
+- **Best value with disclosed hardware: [CloudNord](https://gamehostingguides.com/reviews/cloudnord/)**: publishes the exact CPU model and clock on plans from $5.19/mo (4 GB), or $3.89 with the XMAS25 code.
 - **Best for modpacks: [ServerPrism](https://gamehostingguides.com/reviews/serverprism/) / [BisectHosting](https://gamehostingguides.com/reviews/bisecthosting/)**: broad modloader support and CPU headroom for heavy packs.
 - **Best free tier: [Server.pro](https://gamehostingguides.com/reviews/server-pro/)**: an actually-usable free server with an honest paid upgrade path.
 - **Cheapest credible entry: [Shockbyte](https://gamehostingguides.com/reviews/shockbyte/)**: $2.50/mo, global nodes; just verify which CPU you land on.
